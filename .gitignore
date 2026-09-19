@@ -19,6 +19,7 @@ package-lock.json.bak
 # Environment / secrets
 .env
 .env.*
+!.env.example
 config/*.env
 !config/*.env.example
 
