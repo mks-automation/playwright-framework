@@ -1,6 +1,8 @@
 // @ts-check
 import { test, expect } from '../../fixture/fixture.js';
+
 import { buildBookingPayload } from '../../api/data/booking.data.js';
+
 import { env } from '../../config/env.js';
 
 test.describe.serial('Booking flow - data from JS file', () => {

@@ -1,5 +1,7 @@
 import { test, expect } from '../../fixture/fixture.js';
+
 import bookingData from '../../data/json/booking.json';
+
 import { env } from '../../config/env.js';
 
 test.describe.serial('Booking flow - data from JSON file', () => {
@@ -29,9 +31,12 @@ test.describe.serial('Booking flow - data from JSON file', () => {
     expect(body.booking).toEqual(bookingData);
 
     bookingId = body.bookingid;
+    
+
   });
 
   test('PUT /booking/:id - updates booking firstname', async ({ bookingApi }) => {
+
     const updatedPayload = { ...bookingData, firstname: 'James' };
 
     const response = await bookingApi.updateBooking(bookingId, updatedPayload, token);

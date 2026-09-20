@@ -9,6 +9,7 @@ package-lock.json.bak
 /playwright/.cache/
 /playwright/.auth/
 
+
 # Allure reports
 /allure-results/
 /allure-report/
